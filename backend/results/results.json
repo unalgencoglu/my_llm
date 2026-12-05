@@ -1,7 +1,83 @@
-{
-  "donanim": "RTX 4060",
-  "model": "qwen3.5:9b",
-  "ttft_ms": 350,
-  "cikis_token": 104,
-  "token_s": 38
-}
+[
+  {
+    "donanim": "RTX 4060",
+    "model": "qwen3.5:9b",
+    "soru_no": 0,
+    "tekrar": 0,
+    "ttft_ms": 90,
+    "cikis_token": 106,
+    "token_s": 38
+  },
+  {
+    "donanim": "RTX 4060",
+    "model": "qwen3.5:9b",
+    "soru_no": 0,
+    "tekrar": 1,
+    "ttft_ms": 78,
+    "cikis_token": 106,
+    "token_s": 38
+  },
+  {
+    "donanim": "RTX 4060",
+    "model": "qwen3.5:9b",
+    "soru_no": 0,
+    "tekrar": 2,
+    "ttft_ms": 59,
+    "cikis_token": 106,
+    "token_s": 39
+  },
+  {
+    "donanim": "RTX 4060",
+    "model": "qwen3.5:9b",
+    "soru_no": 1,
+    "tekrar": 0,
+    "ttft_ms": 80,
+    "cikis_token": 1380,
+    "token_s": 39
+  },
+  {
+    "donanim": "RTX 4060",
+    "model": "qwen3.5:9b",
+    "soru_no": 1,
+    "tekrar": 1,
+    "ttft_ms": 88,
+    "cikis_token": 1380,
+    "token_s": 39
+  },
+  {
+    "donanim": "RTX 4060",
+    "model": "qwen3.5:9b",
+    "soru_no": 1,
+    "tekrar": 2,
+    "ttft_ms": 66,
+    "cikis_token": 1380,
+    "token_s": 40
+  },
+  {
+    "donanim": "RTX 4060",
+    "model": "qwen3.5:9b",
+    "soru_no": 2,
+    "tekrar": 0,
+    "ttft_ms": 85,
+    "cikis_token": 180,
+    "token_s": 41
+  },
+  {
+    "donanim": "RTX 4060",
+    "model": "qwen3.5:9b",
+    "soru_no": 2,
+    "tekrar": 1,
+    "ttft_ms": 77,
+    "cikis_token": 180,
+    "token_s": 41
+  },
+  {
+    "donanim": "RTX 4060",
+    "model": "qwen3.5:9b",
+    "soru_no": 2,
+    "tekrar": 2,
+    "ttft_ms": 63,
+    "cikis_token": 180,
+    "token_s": 41
+  }
+]
