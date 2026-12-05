@@ -1,0 +1,7 @@
+{
+  "donanim": "RTX 4060",
+  "model": "qwen3.5:9b",
+  "ttft_ms": 350,
+  "cikis_token": 104,
+  "token_s": 38
+}
